@@ -1,0 +1,563 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-28T16:45:00+05:30",
+  "profile": {
+    "name": "Vishwajeet Bedse",
+    "role": "Computer Engineering student, NMIMS Hyderabad",
+    "intro": "I am a 2nd-year undergrad writing mostly C, C++, Rust, Python, and TypeScript. I build small tools, browser extensions, and websites when something annoys me enough to fix it.",
+    "location": "Hyderabad, India",
+    "email": "vishwajeetbedse@gmail.com",
+    "githubUsername": "vishwajeetbedse",
+    "footerNote": "Vishwajeet Bedse · Hyderabad"
+  },
+  "about": [
+    "I study Computer Engineering at SVKM's NMIMS Hyderabad (2025–present). Before that I went to Podar International School (2012–2023). I also handle the website for IEEE Robotics & Automation Society at NMIMS.",
+    "I solve problems on LeetCode daily and spend most of my spare coding time learning about systems, low-level programming, and tooling. Away from the laptop, I make playlists and play games in bursts."
+  ],
+  "stack": [
+    {
+      "id": "st-1",
+      "group": "Languages",
+      "items": "C, C++, Rust, Python, Java, JavaScript, TypeScript, Lua, Bash"
+    },
+    {
+      "id": "st-2",
+      "group": "Web",
+      "items": "React, Next.js, Node.js, Vite, Tailwind CSS, FastAPI"
+    },
+    {
+      "id": "st-3",
+      "group": "Data",
+      "items": "PostgreSQL, MySQL, SQLite, Supabase, Prisma"
+    },
+    {
+      "id": "st-4",
+      "group": "Other",
+      "items": "Linux, Git, Vercel, Chrome Extensions, Tauri, Arduino"
+    },
+    {
+      "id": "st-5",
+      "group": "Spoken",
+      "items": "Marathi (native), English"
+    }
+  ],
+  "links": [
+    {
+      "id": "ln-1",
+      "label": "email",
+      "display": "vishwajeetbedse@gmail.com",
+      "url": "mailto:vishwajeetbedse@gmail.com"
+    },
+    {
+      "id": "ln-2",
+      "label": "github",
+      "display": "github.com/vishwajeetbedse",
+      "url": "https://github.com/vishwajeetbedse"
+    },
+    {
+      "id": "ln-3",
+      "label": "linkedin",
+      "display": "linkedin.com/in/vishwajeet-bedse",
+      "url": "https://www.linkedin.com/in/vishwajeet-bedse/"
+    },
+    {
+      "id": "ln-4",
+      "label": "leetcode",
+      "display": "leetcode.com/u/Vishwajeet_Bedse",
+      "url": "https://leetcode.com/u/Vishwajeet_Bedse/"
+    },
+    {
+      "id": "ln-5",
+      "label": "codeforces",
+      "display": "codeforces.com/profile/VishwajeetBedse",
+      "url": "https://codeforces.com/profile/VishwajeetBedse"
+    },
+    {
+      "id": "ln-6",
+      "label": "hackerrank",
+      "display": "hackerrank.com/profile/vishwajeetbedse",
+      "url": "https://www.hackerrank.com/profile/vishwajeetbedse"
+    },
+    {
+      "id": "ln-7",
+      "label": "x",
+      "display": "@VishwajeetBedse",
+      "url": "https://x.com/VishwajeetBedse"
+    },
+    {
+      "id": "ln-8",
+      "label": "last.fm",
+      "display": "last.fm/user/vishwajeetbedse",
+      "url": "https://www.last.fm/user/vishwajeetbedse"
+    },
+    {
+      "id": "ln-9",
+      "label": "steam",
+      "display": "steamcommunity.com",
+      "url": "https://steamcommunity.com/profiles/76561198723000404"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p-offload",
+      "slug": "offload",
+      "title": "offload",
+      "year": "2026",
+      "status": "Live",
+      "accent": "yellow",
+      "tags": "rust, python, windows",
+      "summary": "Read-only Windows disk inspector that runs locally, with an optional Python explainer.",
+      "repoUrl": "https://github.com/vishwajeetbedse/offload",
+      "liveUrl": "",
+      "featured": true,
+      "source": "manual",
+      "blocks": [
+        {
+          "id": "b1",
+          "type": "heading",
+          "content": "Why I built it"
+        },
+        {
+          "id": "b2",
+          "type": "paragraph",
+          "content": "I wanted a fast way to see where disk space on Windows was actually going without running anything destructive or uploading directory trees anywhere."
+        },
+        {
+          "id": "b3",
+          "type": "heading",
+          "content": "How it works"
+        },
+        {
+          "id": "b4",
+          "type": "bullet",
+          "content": "Scans folders strictly read-only in Rust so it stays fast and cannot accidentally delete files."
+        },
+        {
+          "id": "b5",
+          "type": "bullet",
+          "content": "Pairs with an optional local Python explainer to summarize large caches and leftover build folders."
+        },
+        {
+          "id": "b6",
+          "type": "callout",
+          "content": "Status: actively iterating on scan speed and clearer output formatting."
+        }
+      ]
+    },
+    {
+      "id": "p-diagnostix",
+      "slug": "diagnostix",
+      "title": "Diagnostix",
+      "year": "2026",
+      "status": "Prototype",
+      "accent": "pink",
+      "tags": "typescript, react, fastapi, sqlite",
+      "summary": "Checks medication orders for dose errors, interactions, and duplicate ingredients using local rules and openFDA/FAERS/RxNorm evidence.",
+      "repoUrl": "https://github.com/vishwajeetbedse/Diagnostrix",
+      "liveUrl": "",
+      "featured": true,
+      "source": "manual",
+      "blocks": [
+        {
+          "id": "b1",
+          "type": "callout",
+          "content": "Prototype only. Not a certified medical device and not for real patient care."
+        },
+        {
+          "id": "b2",
+          "type": "heading",
+          "content": "Architecture"
+        },
+        {
+          "id": "b3",
+          "type": "bullet",
+          "content": "Decision layer: local deterministic rules engine (12 rules) over a curated formulary and DDInter."
+        },
+        {
+          "id": "b4",
+          "type": "bullet",
+          "content": "Evidence layer: openFDA labels, FAERS reports, and RxNorm cached in SQLite behind a circuit breaker."
+        },
+        {
+          "id": "b5",
+          "type": "bullet",
+          "content": "Explanation layer: local Qwen2.5 rewrites text only, with a grounding check that rejects unverified numbers."
+        },
+        {
+          "id": "b6",
+          "type": "bullet",
+          "content": "Audit ledger: every decision is appended to a SHA-256 hash chain."
+        }
+      ]
+    },
+    {
+      "id": "p-notebook2pdf",
+      "slug": "notebook2pdf",
+      "title": "Notebook2PDF",
+      "year": "2026",
+      "status": "Live",
+      "accent": "blue",
+      "tags": "typescript, react, vite, katex",
+      "summary": "Converts Jupyter notebooks (.ipynb) to A4 PDFs inside the browser without LaTeX or uploads.",
+      "repoUrl": "https://github.com/vishwajeetbedse/Notebook2PDF",
+      "liveUrl": "https://notebook2pdf.vercel.app",
+      "featured": true,
+      "source": "manual",
+      "blocks": [
+        {
+          "id": "b1",
+          "type": "heading",
+          "content": "The problem"
+        },
+        {
+          "id": "b2",
+          "type": "paragraph",
+          "content": "Jupyter's built-in PDF export needs a huge LaTeX install and routinely cuts off long code lines at the page margin."
+        },
+        {
+          "id": "b3",
+          "type": "heading",
+          "content": "Approach"
+        },
+        {
+          "id": "b4",
+          "type": "bullet",
+          "content": "Reads the .ipynb file locally with the HTML5 File API — nothing leaves your device."
+        },
+        {
+          "id": "b5",
+          "type": "bullet",
+          "content": "Renders markdown and math with remark + KaTeX, and code with syntax highlighting."
+        },
+        {
+          "id": "b6",
+          "type": "bullet",
+          "content": "Uses a strict @media print stylesheet for clean A4 margins and wrapped lines."
+        }
+      ]
+    },
+    {
+      "id": "p-jacamar",
+      "slug": "jacamar",
+      "title": "Jacamar",
+      "year": "2026",
+      "status": "Live",
+      "accent": "mint",
+      "tags": "typescript",
+      "summary": "A small GitHub issue finder to surface issues worth working on.",
+      "repoUrl": "https://github.com/vishwajeetbedse/Jacamar",
+      "liveUrl": "",
+      "featured": true,
+      "source": "manual",
+      "blocks": [
+        {
+          "id": "b1",
+          "type": "paragraph",
+          "content": "Built to cut through GitHub search noise when looking for approachable open-source issues to contribute to."
+        },
+        {
+          "id": "b2",
+          "type": "todo",
+          "content": "Write up filtering heuristics and notes here.",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "id": "p-lc-archive",
+      "slug": "leetcode-archive",
+      "title": "LeetCode Submission Archive",
+      "year": "2026",
+      "status": "Live",
+      "accent": "yellow",
+      "tags": "javascript, chrome extension, csv",
+      "summary": "Chrome extension that exports your complete LeetCode submission history into a CSV file.",
+      "repoUrl": "https://github.com/vishwajeetbedse/Submission-Code-Archive-for-LeetCode-Export",
+      "liveUrl": "",
+      "featured": true,
+      "source": "manual",
+      "blocks": [
+        {
+          "id": "b1",
+          "type": "paragraph",
+          "content": "Extracts, archives, and exports LeetCode submissions locally into a structured CSV so you own a backup of your practice."
+        }
+      ]
+    },
+    {
+      "id": "p-lc-streak",
+      "slug": "leetcode-streak",
+      "title": "LeetCode Current Streak",
+      "year": "2026",
+      "status": "Live",
+      "accent": "blue",
+      "tags": "javascript, chrome extension",
+      "summary": "Shows your current streak right beside the max streak on your LeetCode profile.",
+      "repoUrl": "https://github.com/vishwajeetbedse/LeetcodeCurrentStreakExtension",
+      "liveUrl": "",
+      "featured": true,
+      "source": "manual",
+      "blocks": [
+        {
+          "id": "b1",
+          "type": "paragraph",
+          "content": "LeetCode shows your max streak but hides your active streak. This tiny extension puts it right next to the max number."
+        }
+      ]
+    },
+    {
+      "id": "p-fierce",
+      "slug": "fierce",
+      "title": "F.I.E.R.C.E.",
+      "year": "2026",
+      "status": "In Progress",
+      "accent": "mint",
+      "tags": "rust, bitboards",
+      "summary": "A chess engine built from scratch in Rust using 64-bit bitboards (private repo).",
+      "repoUrl": "",
+      "liveUrl": "",
+      "featured": true,
+      "source": "manual",
+      "blocks": [
+        {
+          "id": "b1",
+          "type": "paragraph",
+          "content": "Fast Intelligent Evaluation & Recursive Chess Engine — represents the board as 64-bit integers so move generation relies on bitwise shifts and masks."
+        },
+        {
+          "id": "b2",
+          "type": "heading",
+          "content": "Progress"
+        },
+        {
+          "id": "b3",
+          "type": "todo",
+          "content": "Piece/board struct architecture and terminal visualizers",
+          "checked": true
+        },
+        {
+          "id": "b4",
+          "type": "todo",
+          "content": "Pawn pushes, captures, and knight moves with wrap-around masks",
+          "checked": true
+        },
+        {
+          "id": "b5",
+          "type": "todo",
+          "content": "Sliding pieces (magic bitboards or ray casting)",
+          "checked": false
+        },
+        {
+          "id": "b6",
+          "type": "todo",
+          "content": "Legal-move filtering and alpha-beta search",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "id": "p-ieee-ras",
+      "slug": "ieee-ras-nmims",
+      "title": "IEEE RAS NMIMS website",
+      "year": "2026",
+      "status": "Live",
+      "accent": "paper",
+      "tags": "next.js, typescript, sanity",
+      "summary": "The chapter website I built and maintain so members can update content themselves.",
+      "repoUrl": "",
+      "liveUrl": "https://ieee-ras-nmims-website.vercel.app",
+      "featured": true,
+      "source": "manual",
+      "blocks": [
+        {
+          "id": "b1",
+          "type": "paragraph",
+          "content": "Built with Next.js and Sanity CMS so chapter members can add events and updates without touching code."
+        }
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl-tool",
+      "name": "Tool / CLI",
+      "description": "Problem, approach, usage snippet, and notes.",
+      "defaultStatus": "In Progress",
+      "defaultAccent": "yellow",
+      "defaultTags": "rust, cli",
+      "blocks": [
+        {
+          "type": "heading",
+          "content": "Problem"
+        },
+        {
+          "type": "paragraph",
+          "content": "What annoyed me enough to write this?"
+        },
+        {
+          "type": "heading",
+          "content": "How it works"
+        },
+        {
+          "type": "bullet",
+          "content": "Key design choice 1"
+        },
+        {
+          "type": "bullet",
+          "content": "Key design choice 2"
+        },
+        {
+          "type": "heading",
+          "content": "Usage"
+        },
+        {
+          "type": "code",
+          "content": "# example command here"
+        },
+        {
+          "type": "heading",
+          "content": "Notes"
+        },
+        {
+          "type": "todo",
+          "content": "First thing to improve",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "id": "tpl-web",
+      "name": "Web App",
+      "description": "Overview, features, stack, and lessons learned.",
+      "defaultStatus": "Live",
+      "defaultAccent": "blue",
+      "defaultTags": "typescript, react",
+      "blocks": [
+        {
+          "type": "heading",
+          "content": "Overview"
+        },
+        {
+          "type": "paragraph",
+          "content": "Short summary of what the app does."
+        },
+        {
+          "type": "heading",
+          "content": "What's inside"
+        },
+        {
+          "type": "bullet",
+          "content": "Core feature A"
+        },
+        {
+          "type": "bullet",
+          "content": "Core feature B"
+        },
+        {
+          "type": "heading",
+          "content": "What broke / learned"
+        },
+        {
+          "type": "paragraph",
+          "content": "Honest notes on bugs, trade-offs, or things I would redo."
+        }
+      ]
+    },
+    {
+      "id": "tpl-ext",
+      "name": "Browser Extension",
+      "description": "Why, permissions, privacy, and changelog.",
+      "defaultStatus": "Live",
+      "defaultAccent": "mint",
+      "defaultTags": "javascript, chrome extension",
+      "blocks": [
+        {
+          "type": "heading",
+          "content": "What it fixes"
+        },
+        {
+          "type": "paragraph",
+          "content": "The one annoying gap on a site that this extension patches."
+        },
+        {
+          "type": "callout",
+          "content": "Runs locally in the browser. No external servers."
+        },
+        {
+          "type": "heading",
+          "content": "Changelog"
+        },
+        {
+          "type": "bullet",
+          "content": "v0.1 — Initial working version"
+        }
+      ]
+    },
+    {
+      "id": "tpl-systems",
+      "name": "Systems / Low-Level",
+      "description": "Goals, data layout, checklist, and references.",
+      "defaultStatus": "In Progress",
+      "defaultAccent": "pink",
+      "defaultTags": "c, rust, systems",
+      "blocks": [
+        {
+          "type": "heading",
+          "content": "Goals"
+        },
+        {
+          "type": "paragraph",
+          "content": "What I am trying to learn or measure."
+        },
+        {
+          "type": "heading",
+          "content": "Layout / invariants"
+        },
+        {
+          "type": "code",
+          "content": "// sketch data layout or protocol notes"
+        },
+        {
+          "type": "heading",
+          "content": "Checklist"
+        },
+        {
+          "type": "todo",
+          "content": "Working minimal prototype",
+          "checked": false
+        },
+        {
+          "type": "todo",
+          "content": "Tests & benchmarks",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "id": "tpl-blank",
+      "name": "Blank Page",
+      "description": "Start with an empty sheet.",
+      "defaultStatus": "In Progress",
+      "defaultAccent": "paper",
+      "defaultTags": "",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": ""
+        }
+      ]
+    }
+  ],
+  "ossCache": {
+    "lastSyncedAt": "",
+    "repos": [],
+    "prs": []
+  },
+  "trash": [],
+  "automation": {
+    "autoSyncGithub": true,
+    "githubUsername": "vishwajeetbedse",
+    "syncIntervalHours": 6,
+    "includeForks": true
+  }
+}
