@@ -895,6 +895,15 @@
   async function init() {
     state.route = parseRoute();
 
+    // Render immediately from embedded DEFAULT_DATA so visitors never see a blank grid
+    if (state.route.page !== "admin") {
+      render();
+    } else if (isSupaConfigured() && state.supaSession && state.supaSession.access_token) {
+      if (app) {
+        app.innerHTML = '<div class="notebook-page"><div class="page-inner"><p class="written-p" style="padding-top:56px;">Checking session...</p></div></div>';
+      }
+    }
+
     // 1. Verify any cached auth session against Supabase Auth server-side
     if (isSupaConfigured() && state.supaSession && state.supaSession.access_token) {
       await verifySupaSession();
@@ -912,7 +921,7 @@
       } catch (e) {}
     }
 
-    // 3. Fallback seed from site-data.json
+    // 3. Refresh seed from site-data.json
     if (!hasLocal && !IS_FILE) {
       try {
         var r = await fetch("/site-data.json", { cache: "no-store" });
@@ -929,7 +938,7 @@
       pullFromSupabase(true);
     }
 
-    // 4. Auto-sync GitHub OSS feed in background if enabled
+    // 5. Auto-sync GitHub OSS feed in background if enabled
     if (state.data.automation && state.data.automation.autoSyncGithub) {
       syncGithubOss(false);
     }
